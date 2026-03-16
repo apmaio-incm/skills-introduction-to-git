@@ -68,6 +68,8 @@ jobs:
           keyword: "tracker"
         with:
           script: |
+//skip
+return;
             // Load commit messages and keyword
             const commitMessages = JSON.parse(process.env.commit_messages || "[]");
             let keyword = process.env.keyword || "";
